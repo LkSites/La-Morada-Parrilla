@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Morada Parrilla | Alta Gastronomia na Brasa</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header id="navbar" class="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link" aria-label="La Morada Parrilla Início">
+                <svg class="logo-svg" viewBox="0 0 360 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g transform="translate(8, 8)">
+                        <path d="M16 4C21 16 32 24 38 40C41 47 40 53 36 56C38 50 37 44 33 38C27 29 19 21 16 4Z" fill="#F5F2EB"/>
+                        <path d="M36 4C31 16 20 24 14 40C11 47 12 53 16 56C14 50 15 44 19 38C25 29 33 21 36 4Z" fill="#F5F2EB"/>
+                        <path d="M26 26C31 33 34 42 32 52C30 45 28 40 26 36C24 40 22 45 20 52C18 42 21 33 26 26Z" fill="#F5F2EB"/>
+                    </g>
+                    <text x="68" y="39" fill="#F5F2EB" font-family="'Cinzel', 'Cormorant Garamond', Georgia, serif" font-weight="600" font-size="30" letter-spacing="3.5">LA MORADA</text>
+                    <line x1="69" y1="50" x2="142" y2="50" stroke="#F5F2EB" stroke-width="1.3" stroke-opacity="0.85"/>
+                    <line x1="69" y1="54" x2="142" y2="54" stroke="#F5F2EB" stroke-width="1.3" stroke-opacity="0.85"/>
+                    <text x="195" y="56" text-anchor="middle" fill="#F5F2EB" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="11.5" letter-spacing="3.2">PARRILLA</text>
+                    <line x1="248" y1="50" x2="345" y2="50" stroke="#F5F2EB" stroke-width="1.3" stroke-opacity="0.85"/>
+                    <line x1="248" y1="54" x2="345" y2="54" stroke="#F5F2EB" stroke-width="1.3" stroke-opacity="0.85"/>
+                </svg>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="nav-links" aria-label="Navegação Principal">
+                <a href="#inicio">Início</a>
+                <a href="#experiencia">A Experiência</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#contato">Localização</a>
+            </nav>
+
+            <!-- Botões Ação -->
+            <div class="nav-actions">
+                <a href="#reservas" class="btn btn-gold">Reservar Mesa</a>
+                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#inicio" class="mobile-link">Início</a>
+            <a href="#experiencia" class="mobile-link">A Experiência</a>
+            <a href="#cardapio" class="mobile-link">Cardápio</a>
+            <a href="#galeria" class="mobile-link">Galeria</a>
+            <a href="#contato" class="mobile-link">Localização</a>
+            <a href="#reservas" class="btn btn-gold mobile-cta">Reservar Mesa</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=85" alt="Cortes nobres grelhando na parrilla com brasas vivas">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-content">
+            <span class="badge-gold reveal">Tradição Portenha &amp; Alta Gastronomia</span>
+            <h1 class="hero-title reveal">A Arte do Fogo,<br>o Respeito ao Corte.</h1>
+            <p class="hero-subtitle reveal">
+                Cortes selecionados com marmoreio superior, maturados com precisão e preparados lentamente sobre brasas de lenha nobre na verdadeira parrilla.
+            </p>
+            <div class="hero-buttons reveal">
+                <a href="#reservas" class="btn btn-gold btn-lg">
+                    <i data-lucide="calendar-check"></i> Garantir Minha Reserva
+                </a>
+                <a href="#cardapio" class="btn btn-outline-light btn-lg">
+                    Explorar Cortes
+                </a>
+            </div>
+        </div>
+
+        <a href="#experiencia" class="scroll-indicator" aria-label="Rolar para baixo">
+            <span>Descubra</span>
+            <i data-lucide="chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- A EXPERIÊNCIA / SOBRE -->
+    <section id="experiencia" class="section section-cream">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images reveal">
+                    <div class="img-main">
+                        <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=85" alt="Bife de Chorizo suculento ao ponto na tábua">
+                    </div>
+                    <div class="img-accent">
+                        <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=600&q=85" alt="Brasas intensas na grelha da parrilla">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">100%</span>
+                        <span class="exp-text">Brasa de Lenha<br>&amp; Carvão Vegetal</span>
+                    </div>
+                </div>
+
+                <div class="about-text reveal">
+                    <span class="section-tag">Nossa Essência</span>
+                    <h2 class="section-title">Onde o tempo desacelera ao redor da brasa</h2>
+                    <p>
+                        Na <strong>La Morada Parrilla</strong>, acreditamos que um grande churrasco começa muito antes do fogo. Trabalhamos exclusivamente com gado de procedência certificada das melhores regiões do pampa, garantindo maciez incomparável e sabor profundo.
+                    </p>
+                    <p>
+                        Nossa grelha inclinada em ferro fundido permite o controle milimétrico da temperatura, selando os sucos naturais da carne e criando aquela crosta dourada e aromática que define a autêntica parrilla sul-americana.
+                    </p>
+
+                    <div class="pillars-grid">
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i data-lucide="flame"></i></div>
+                            <div>
+                                <h4>Fogo Vivo</h4>
+                                <p>Calor controlado sem labaredas diretas, preservando a suculência.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i data-lucide="award"></i></div>
+                            <div>
+                                <h4>Cortes Certificados</h4>
+                                <p>Raças britânicas com alto grau de marmoreio e maturação.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i data-lucide="wine"></i></div>
+                            <div>
+                                <h4>Adega Climatizada</h4>
+                                <p>Mais de 120 rótulos selecionados do Novo e Velho Mundo.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i data-lucide="utensils"></i></div>
+                            <div>
+                                <h4>Acompanhamentos Autorais</h4>
+                                <p>Receitas clássicas finalizadas na brasa e ingredientes frescos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO INTERATIVO -->
+    <section id="cardapio" class="section section-green">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-tag gold">Seleção do Mestre Parrillero</span>
+                <h2 class="section-title light">Nosso Cardápio</h2>
+                <p class="section-desc light">
+                    Clique em qualquer prato para conferir sugestões de ponto, peso e harmonização com nossa adega.
+                </p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="menu-filters reveal" role="tablist">
+                <button class="filter-btn active" data-filter="todos">Todos os Itens</button>
+                <button class="filter-btn" data-filter="cortes">Cortes Nobres</button>
+                <button class="filter-btn" data-filter="compartilhar">Para Compartilhar</button>
+                <button class="filter-btn" data-filter="acompanhamentos">Acompanhamentos</button>
+                <button class="filter-btn" data-filter="sobremesas">Sobremesas</button>
+            </div>
+
+            <!-- Grid de Pratos (Renderizado via JS) -->
+            <div id="menu-grid" class="menu-grid"></div>
+        </div>
+    </section>
+
+    <!-- GALERIA DE CARNES -->
+    <section id="galeria" class="section section-cream">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-tag">Visual &amp; Sabor</span>
+                <h2 class="section-title">Galeria da Brasa</h2>
+                <p class="section-desc">
+                    Um olhar de perto sobre a textura, o marmoreio e o ponto perfeito dos nossos cortes. Clique para ampliar.
+                </p>
+            </div>
+
+            <div class="gallery-grid reveal">
+                <figure class="gallery-item item-large" data-index="0">
+                    <img src="https://images.unsplash.com/photo-1615937657715-bc7b4b7962c1?auto=format&fit=crop&w=1000&q=85" alt="Tomahawk Steak maturado grelhado no ponto perfeito">
+                    <figcaption>
+                        <span>Corte Especial</span>
+                        <h4>Tomahawk Dry-Aged (900g)</h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-index="1">
+                    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=85" alt="Bife Ancho fatiado com flor de sal e alecrim">
+                    <figcaption>
+                        <span>Clássico Argentino</span>
+                        <h4>Ojo de Bife com Flor de Sal</h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-index="2">
+                    <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=800&q=85" alt="Assado de Tira cortado transversalmente na tábua">
+                    <figcaption>
+                        <span>Fogo Lento</span>
+                        <h4>Assado de Tira Especial</h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-index="3">
+                    <img src="https://images.unsplash.com/photo-1588168333986-5078d3ae3976?auto=format&fit=crop&w=800&q=85" alt="Picanha nobre selada com capa de gordura dourada">
+                    <figcaption>
+                        <span>Preferência Nacional</span>
+                        <h4>Picanha Angus na Brasa</h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-index="4">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=85" alt="Espetos e cortes variados grelhando sobre o carvão">
+                    <figcaption>
+                        <span>Parrilla Tradicional</span>
+                        <h4>Seleção do Parrillero</h4>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESERVAS -->
+    <section id="reservas" class="section section-green-dark">
+        <div class="container">
+            <div class="reservation-wrapper reveal">
+                <div class="reservation-info">
+                    <span class="section-tag gold">Atendimento Exclusivo</span>
+                    <h2 class="section-title light">Reserve sua Mesa</h2>
+                    <p>
+                        Garanta seu lugar em nosso salão principal, varanda climatizada ou mesa próxima à parrilla para acompanhar o trabalho dos nossos mestres assadores.
+                    </p>
+
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <i data-lucide="clock"></i>
+                            <div>
+                                <h5>Horário de Funcionamento</h5>
+                                <p>Terça a Sexta: 12h às 15h30 | 19h às 23h30</p>
+                                <p>Sábados: 12h às 00h | Domingos: 12h às 17h</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i data-lucide="users"></i>
+                            <div>
+                                <h5>Eventos &amp; Confraternizações</h5>
+                                <p>Salão privativo para grupos de até 35 pessoas com menu fechado.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservation-form-card">
+                    <form id="reservation-form" novalidate>
+                        <h3>Dados da Reserva</h3>
+                        
+                        <div class="form-group">
+                            <label for="res-name">Nome Completo *</label>
+                            <input type="text" id="res-name" placeholder="Ex: Carlos Eduardo Mendes" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-phone">WhatsApp / Telefone *</label>
+                                <input type="tel" id="res-phone" placeholder="(11) 99999-9999" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-guests">Pessoas *</label>
+                                <select id="res-guests" required>
+                                    <option value="2">2 Pessoas</option>
+                                    <option value="3">3 Pessoas</option>
+                                    <option value="4" selected>4 Pessoas</option>
+                                    <option value="5">5 Pessoas</option>
+                                    <option value="6">6 Pessoas</option>
+                                    <option value="8+">8 ou mais pessoas</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-date">Data *</label>
+                                <input type="date" id="res-date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-time">Horário *</label>
+                                <select id="res-time" required>
+                                    <option value="12:30">12:30 (Almoço)</option>
+                                    <option value="13:30">13:30 (Almoço)</option>
+                                    <option value="19:30">19:30 (Jantar)</option>
+                                    <option value="20:30" selected>20:30 (Jantar)</option>
+                                    <option value="21:30">21:30 (Jantar)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="res-notes">Preferência de Ambiente ou Observação</label>
+                            <input type="text" id="res-notes" placeholder="Ex: Mesa próxima à parrilla, aniversário...">
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-full">
+                            Confirmar Solicitação de Reserva
+                        </button>
+                    </form>
+
+                    <!-- Estado de Sucesso -->
+                    <div id="reservation-success" class="reservation-success hidden">
+                        <div class="success-icon">
+                            <i data-lucide="check-circle-2"></i>
+                        </div>
+                        <h3>Reserva Pré-Confirmada!</h3>
+                        <p id="success-details"></p>
+                        <div class="reservation-code">
+                            Código: <strong id="res-code">LM-8492</strong>
+                        </div>
+                        <button id="new-reservation-btn" class="btn btn-outline-dark">Fazer Outra Reserva</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER & CONTATO -->
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <svg class="logo-svg footer-logo" viewBox="0 0 360 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g transform="translate(8, 8)">
+                            <path d="M16 4C21 16 32 24 38 40C41 47 40 53 36 56C38 50 37 44 33 38C27 29 19 21 16 4Z" fill="#F5F2EB"/>
+                            <path d="M36 4C31 16 20 24 14 40C11 47 12 53 16 56C14 50 15 44 19 38C25 29 33 21 36 4Z" fill="#F5F2EB"/>
+                            <path d="M26 26C31 33 34 42 32 52C30 45 28 40 26 36C24 40 22 45 20 52C18 42 21 33 26 26Z" fill="#F5F2EB"/>
+                        </g>
+                        <text x="68" y="39" fill="#F5F2EB" font-family="'Cinzel', 'Cormorant Garamond', Georgia, serif" font-weight="600" font-size="30" letter-spacing="3.5">LA MORADA</text>
+                        <line x1="69" y1="50" x2="142" y2="50" stroke="#F5F2EB" stroke-width="1.3" stroke-opacity="0.85"/>
+                        <line x1="69" y1="54" x2="142" y2="54" stroke="#F5F2EB" stroke-width="1.3" stroke-opacity="0.85"/>
+                        <text x="195" y="56" text-anchor="middle" fill="#F5F2EB" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="11.5" letter-spacing="3.2">PARRILLA</text>
+                        <line x1="248" y1="50" x2="345" y2="50" stroke="#F5F2EB" stroke-width="1.3" stroke-opacity="0.85"/>
+                        <line x1="248" y1="54" x2="345" y2="54" stroke="#F5F2EB" stroke-width="1.3" stroke-opacity="0.85"/>
+                    </svg>
+                    <p>
+                        O verdadeiro culto ao fogo, aos cortes nobres e à hospitalidade. Uma experiência gastronômica inesquecível em cada detalhe.
+                    </p>
+                    <div class="social-links">
+                        <a href="#contato" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#contato" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#reservas" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#experiencia">A Experiência</a></li>
+                        <li><a href="#cardapio">Cardápio Completo</a></li>
+                        <li><a href="#galeria">Galeria de Cortes</a></li>
+                        <li><a href="#reservas">Reservas Online</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Endereço &amp; Contato</h4>
+                    <ul class="contact-list">
+                        <li><i data-lucide="map-pin"></i> Av. das Araucárias, 1450 — Jardins, São Paulo - SP</li>
+                        <li><i data-lucide="phone"></i> (11) 3456-7890</li>
+                        <li><i data-lucide="smartphone"></i> (11) 99876-5432 (WhatsApp)</li>
+                        <li><i data-lucide="mail"></i> reservas@lamoradaparrilla.com.br</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 La Morada Parrilla. Todos os direitos reservados.</p>
+                <p>Valet no local &bull; Acessibilidade completa &bull; Adega Climatizada</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE DETALHES DO PRATO -->
+    <div id="dish-modal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close" aria-label="Fechar Modal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX DA GALERIA -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="lightbox-close" class="lightbox-close" aria-label="Fechar Galeria">
+            <i data-lucide="x"></i>
+        </button>
+        <button id="lightbox-prev" class="lightbox-nav prev" aria-label="Anterior">
+            <i data-lucide="chevron-left"></i>
+        </button>
+        <div class="lightbox-stage">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+        <button id="lightbox-next" class="lightbox-nav next" aria-label="Próxima">
+            <i data-lucide="chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Externo -->
+    <script src="script.js"></script>
+</body>
+</html>
